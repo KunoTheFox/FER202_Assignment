@@ -13,7 +13,7 @@ function Cart() {
 
   // Calculate the final grand total
   const grandTotal = cartItems.reduce(
-    (total, item) => total + item.product.discountPrice * item.quantity,
+    (total, item) => total + (item.product.cartPrice || item.product.discountPrice) * item.quantity,
     0
   );
 
@@ -51,6 +51,7 @@ function Cart() {
                 <tr>
                   <th>No</th>
                   <th>Name</th>
+                  <th>Size</th>
                   <th>Price</th>
                   <th>Quantity</th>
                   <th>Amount</th>
@@ -60,10 +61,14 @@ function Cart() {
               <tbody>
                 {cartItems.map((item, index) => {
                   const { product, quantity } = item;
-                  const itemAmount = product.discountPrice * quantity;
+                  const itemPrice = product.cartPrice || product.discountPrice;
+                  const itemAmount = itemPrice * quantity;
+                  const cartItemId = product.selectedSize 
+                    ? `${product.id}-${product.selectedSize}` 
+                    : product.id;
 
                   return (
-                    <tr key={product.id}>
+                    <tr key={cartItemId}>
                       <td>{index + 1}</td>
                       <td>
                         <div className="cart-item-name">
@@ -74,21 +79,22 @@ function Cart() {
                           </div>
                         </div>
                       </td>
-                      <td>${product.discountPrice.toFixed(2)}</td>
+                      <td style={{ fontWeight: '500' }}>{product.selectedSize || 'N/A'}</td>
+                      <td>${itemPrice.toFixed(2)}</td>
                       <td>
                         <input
                           type="number"
                           className="cart-qty-input"
                           value={quantity}
                           min="1"
-                          onChange={(e) => updateQuantity(product.id, parseInt(e.target.value) || 1)}
+                          onChange={(e) => updateQuantity(cartItemId, parseInt(e.target.value) || 1)}
                         />
                       </td>
                       <td className="cart-item-amount">${itemAmount.toFixed(2)}</td>
                       <td>
                         <button
                           className="btn-remove"
-                          onClick={() => removeFromCart(product.id)}
+                          onClick={() => removeFromCart(cartItemId)}
                           style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}
                         >
                           <FaTrash /> Remove
@@ -113,18 +119,27 @@ function Cart() {
                   <thead>
                     <tr>
                       <th>Name</th>
+                      <th>Size</th>
                       <th>Qty</th>
                       <th>Final Price</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {cartItems.map((item) => (
-                      <tr key={item.product.id}>
-                        <td className="summary-name">{item.product.name}</td>
-                        <td>{item.quantity}</td>
-                        <td>${(item.product.discountPrice * item.quantity).toFixed(2)}</td>
-                      </tr>
-                    ))}
+                    {cartItems.map((item) => {
+                      const itemPrice = item.product.cartPrice || item.product.discountPrice;
+                      const cartItemId = item.product.selectedSize 
+                        ? `${item.product.id}-${item.product.selectedSize}` 
+                        : item.product.id;
+                        
+                      return (
+                        <tr key={cartItemId}>
+                          <td className="summary-name">{item.product.name}</td>
+                          <td style={{ fontWeight: '500' }}>{item.product.selectedSize || 'N/A'}</td>
+                          <td>{item.quantity}</td>
+                          <td>${(itemPrice * item.quantity).toFixed(2)}</td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
 

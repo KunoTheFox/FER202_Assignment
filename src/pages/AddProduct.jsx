@@ -28,8 +28,8 @@ function AddProduct() {
   const [image, setImage] = useState('');
   const [ingredients, setIngredients] = useState('');
   const [sizeSmall, setSizeSmall] = useState(false);
-  const [sizeBig, setSizeBig] = useState(false);
-  const [sizeFamily, setSizeFamily] = useState(false);
+  const [sizeMedium, setSizeMedium] = useState(false);
+  const [sizeLarge, setSizeLarge] = useState(false);
   const [servingSize, setServingSize] = useState('');
   const [available, setAvailable] = useState(true);
 
@@ -86,7 +86,7 @@ function AddProduct() {
 
     if (image.trim() === '') { setImageError('Image URL is required.'); isValid = false; }
     if (ingredients.trim() === '') { setIngredientsError('Ingredients are required.'); isValid = false; }
-    if (!sizeSmall && !sizeBig && !sizeFamily) { setSizeError('At least one size is required.'); isValid = false; }
+    if (!sizeSmall && !sizeMedium && !sizeLarge) { setSizeError('At least one size is required.'); isValid = false; }
     if (servingSize.trim() === '') { setServingSizeError('Amount per serving is required.'); isValid = false; }
 
     return isValid;
@@ -107,7 +107,7 @@ function AddProduct() {
       discountPrice: Number(discountPrice),
       image: image.trim(),
       ingredients: ingredients.trim(),
-      size: [sizeSmall && 'Small', sizeBig && 'Big', sizeFamily && 'Family'].filter(Boolean).join(', '),
+      size: [sizeSmall && 'Small', sizeMedium && 'Medium', sizeLarge && 'Large'].filter(Boolean).join(', '),
       servingSize: servingSize.trim(),
       available: available
     };
@@ -243,11 +243,11 @@ function AddProduct() {
                   <label style={{ flex: 1, border: sizeSmall ? '2px solid var(--color-primary)' : '1px solid var(--color-border)', borderRadius: '6px', padding: '8px 5px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', backgroundColor: sizeSmall ? '#fdf9f5' : '#fff', fontSize: '0.85rem' }}>
                     <input type="checkbox" checked={sizeSmall} onChange={(e) => setSizeSmall(e.target.checked)} style={{ marginRight: '5px' }} /> SMALL
                   </label>
-                  <label style={{ flex: 1, border: sizeBig ? '2px solid var(--color-primary)' : '1px solid var(--color-border)', borderRadius: '6px', padding: '8px 5px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', backgroundColor: sizeBig ? '#fdf9f5' : '#fff', fontSize: '0.85rem' }}>
-                    <input type="checkbox" checked={sizeBig} onChange={(e) => setSizeBig(e.target.checked)} style={{ marginRight: '5px' }} /> BIG
+                  <label style={{ flex: 1, border: sizeMedium ? '2px solid var(--color-primary)' : '1px solid var(--color-border)', borderRadius: '6px', padding: '8px 5px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', backgroundColor: sizeMedium ? '#fdf9f5' : '#fff', fontSize: '0.85rem' }}>
+                    <input type="checkbox" checked={sizeMedium} onChange={(e) => setSizeMedium(e.target.checked)} style={{ marginRight: '5px' }} /> MEDIUM
                   </label>
-                  <label style={{ flex: 1, border: sizeFamily ? '2px solid var(--color-primary)' : '1px solid var(--color-border)', borderRadius: '6px', padding: '8px 5px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', backgroundColor: sizeFamily ? '#fdf9f5' : '#fff', fontSize: '0.85rem' }}>
-                    <input type="checkbox" checked={sizeFamily} onChange={(e) => setSizeFamily(e.target.checked)} style={{ marginRight: '5px' }} /> FAMILY
+                  <label style={{ flex: 1, border: sizeLarge ? '2px solid var(--color-primary)' : '1px solid var(--color-border)', borderRadius: '6px', padding: '8px 5px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', backgroundColor: sizeLarge ? '#fdf9f5' : '#fff', fontSize: '0.85rem' }}>
+                    <input type="checkbox" checked={sizeLarge} onChange={(e) => setSizeLarge(e.target.checked)} style={{ marginRight: '5px' }} /> LARGE
                   </label>
                 </div>
                 {sizeError && <p className="form-error-message">{sizeError}</p>}

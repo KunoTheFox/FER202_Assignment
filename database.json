@@ -15,9 +15,9 @@
       "description": "Classic sourdough bread with a crispy crust and soft tangy interior. Made with a natural starter and slow-fermented overnight.",
       "price": 8,
       "discountPrice": 7,
-      "image": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/19R-PviPrjFRLRYjRFHPUjuMZBLL8cdljMaw_FRgZcc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cGl4YWJheS5jb20v/cGhvdG8vMjAyMC8w/NC8wNC8xMS8wNi9z/b3VyZG91Z2gtYnJl/YWQtNTAwMTgzM182/NDAuanBn",
       "ingredients": "Flour, Water, Salt, Natural Starter",
-      "size": "Small, Big",
+      "size": "Small, Medium",
       "servingSize": "1 loaf",
       "available": false,
       "id": "1"
@@ -29,12 +29,12 @@
       "description": "Warm chocolate cake with a gooey molten center. Served fresh from the oven with a dusting of powdered sugar.",
       "price": 35,
       "discountPrice": 30,
-      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/NE-5Q7e-ZVHpuDnOibtZf5SEFQf_I_PSu5s5Z4wD_vk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzEv/OTQwLzAyNS9zbWFs/bC93YXJtLWNob2Nv/bGF0ZS1sYXZhLWNh/a2Utd2l0aC12YW5p/bGxhLWljZS1jcmVh/bS1kZWxpY2lvdXMt/ZGVzc2VydC1zdG9j/ay1waG90by5qcGc",
       "ingredients": "Dark Chocolate, Butter, Sugar, Eggs, Flour",
       "available": true,
       "rating": 4.9,
       "servingSize": "2 pieces",
-      "size": "Big, Family"
+      "size": "Medium, Large"
     },
     {
       "id": "3",
@@ -43,12 +43,12 @@
       "description": "Flaky, buttery croissant with 27 layers of thin dough. Golden on the outside and light and airy on the inside.",
       "price": 5,
       "discountPrice": 4,
-      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/DFrOBZoNr6qkSX0qMyWND0IFIHUt_jwn9xdKwonlEM8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2NodWxzdGFkYmFr/ZXJ5c29sdXRpb25z/LnVzL2NvbnRlbnRh/c3NldHMvN2NlZjYx/Njk0Mjk5NDMzNWEx/ZGM4ODY4YzQ5MThm/MmUvMTc5MTE1MDAt/c2NodWxzdGFkLWxh/cmdlLWFsbC1idXR0/ZXItY3VydmVkLWNy/b2lzc2FudHMuanBn/P2hlaWdodD01MTIm/JnJtb2RlPW1heA",
       "ingredients": "Flour, Butter, Sugar, Yeast, Milk",
       "available": true,
       "rating": 4.7,
       "servingSize": "3 loafs",
-      "size": "Small, Big, Family"
+      "size": "Small, Medium, Large"
     },
     {
       "id": "4",
@@ -57,12 +57,12 @@
       "description": "Soft and chewy cookies loaded with semi-sweet chocolate chips. Baked to golden perfection with a slightly crispy edge.",
       "price": 12,
       "discountPrice": 10,
-      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/M-gAyYx4ii0dNkXlrDSCs6BfuMZLdEX2CTuc8z29tQ0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9idXR0/ZXJudXRiYWtlcnli/bG9nLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyMC8xMi9j/aG9jb2xhdGUtY2hp/cC1jb29raWUtc3Vy/ZmFjZS02ODN4MTAy/NC5qcGc",
       "ingredients": "Flour, Butter, Brown Sugar, Chocolate Chips, Vanilla",
       "available": true,
       "rating": 4.6,
       "servingSize": "2 cookies",
-      "size": "Small, Big"
+      "size": "Small, Medium"
     },
     {
       "id": "5",
@@ -71,12 +71,12 @@
       "description": "Creamy New York-style cheesecake topped with fresh strawberry compote on a buttery graham cracker crust.",
       "price": 40,
       "discountPrice": 35,
-      "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/wtfmD9Yl2kzHWStJKY9w0t4TEggU0x1fhTZE2-A3lec/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jaGVs/c3dlZXRzLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNC8w/Ni9jdXQtaW50by1z/dHJhd2JlcnJ5LWNo/ZWVzZWNha2V2Ni03/Njh4MTAyNC5qcGc",
       "ingredients": "Cream Cheese, Sugar, Graham Crackers, Strawberries",
       "available": true,
       "rating": 4.9,
       "servingSize": "1 whole",
-      "size": "Big, Family"
+      "size": "Medium, Large"
     },
     {
       "id": "6",
@@ -85,26 +85,26 @@
       "description": "Soft, pillowy cinnamon roll swirled with brown sugar and cinnamon, topped with a generous drizzle of cream cheese frosting.",
       "price": 7,
       "discountPrice": 6,
-      "image": "https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/j5GjnhTph4giA7llPLM3eXKqR-FHDcZjikVGZd5v7ww/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTAv/Mzk3LzAxNS9zbWFs/bC9hLWNpbm5hbW9u/LXJvbGwtY292ZXJl/ZC1pbi1wb3dkZXJl/ZC1zdWdhci1waG90/by5qcGVn",
       "ingredients": "Flour, Cinnamon, Brown Sugar, Butter, Cream Cheese",
       "available": true,
       "rating": 4.8,
       "servingSize": "5 pieces",
-      "size": "Small, Big, Family"
+      "size": "Small, Medium, Large"
     },
     {
       "id": "7",
-      "name": "Multigrain Baguette",
+      "name": "Multigrain Bread",
       "category": "Bread",
       "description": "A hearty baguette made from a blend of whole wheat, oats, and seeds. Nutritious, filling, and perfect for any sandwich.",
       "price": 6,
       "discountPrice": 5,
-      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/hsKSvoxLeBqwefcBxRKHSfwdqseI_9ak2Pg99ry7rOU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTU3/NTg4MTcyL3Bob3Rv/L211bHRpZ3JhaW4t/YnJlYWQtaGFsZndh/eS1zbGljZWQuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPVlh/d2dCLVdVVkFSZUtQ/TUdfMGNBTnlSWVVU/STVuU1VuWkg0YmFM/dFk4cXM9",
       "ingredients": "Whole Wheat Flour, Oats, Sunflower Seeds, Flaxseeds, Water",
       "available": true,
       "rating": 4.5,
       "servingSize": "1 loaf",
-      "size": "Small, Big"
+      "size": "Small, Medium"
     },
     {
       "name": "Almond Biscotti",
@@ -112,10 +112,10 @@
       "description": "Traditional Italian twice-baked almond cookies. Perfectly crispy and ideal for dipping in coffee or tea.",
       "price": 10,
       "discountPrice": 9,
-      "image": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/FR_53iO-UaVBkgrHc2Ysn10RK3NnK7GJRuhLvQEc-aI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/amVzc2ljYWdhdmlu/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNS8xMi9hbG1v/bmQtYmlzY290dGkt/NDguanBn",
       "ingredients": "Flour, Almonds, Sugar, Eggs, Baking Powder",
-      "size": "Big, Family",
-      "servingSize": "4 pieces",
+      "size": "Medium, Large",
+      "servingSize": "4 cookies",
       "available": false,
       "id": "8"
     },
@@ -126,12 +126,12 @@
       "description": "Dark, dense, and flavorful rye bread with caraway seeds. A must-have for deli sandwiches.",
       "price": 7,
       "discountPrice": 6,
-      "image": "https://images.unsplash.com/photo-1598373182133-52452f7691ef?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/poU0L0LWh3-Kfzb6qkU4MTyttqC7_lxB9bXaqU7U39E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bWFzaGVkLmNvbS9p/bWcvZ2FsbGVyeS9u/by1rbmVhZC1yeWUt/YnJlYWQvc3RlcC04/LXNsaWNlLWFuZC1z/ZXJ2ZS10aGUtcnll/LWJyZWFkLTE2OTYw/MDYyMTkuanBn",
       "ingredients": "Rye Flour, Wheat Flour, Water, Caraway Seeds, Yeast",
       "available": true,
       "rating": 4.6,
       "servingSize": "3 slices",
-      "size": "Small, Big, Family"
+      "size": "Small, Medium, Large"
     },
     {
       "id": "10",
@@ -140,12 +140,12 @@
       "description": "A classic thin French loaf with a crisp, golden-brown crust and a chewy, airy interior.",
       "price": 5,
       "discountPrice": 4,
-      "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bfcbc?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/evd9Vmfl-cBqNii_wIUZBlzUkSvCsLO2uj_sH7FNlfQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9rYWph/Ymktc3RvcmVmcm9u/dHMtcHJvZHVjdGlv/bi5rYWphYmktY2Ru/LmNvbS9rYWphYmkt/c3RvcmVmcm9udHMt/cHJvZHVjdGlvbi9i/bG9ncy8zMzk2NS9p/bWFnZXMvMWYySlFj/TzZTNE9BTGhpcEFY/d1hfQmFndWV0dGVz/X29wdGltaXplZC5q/cGc",
       "ingredients": "Flour, Water, Yeast, Salt",
       "available": true,
       "rating": 4.8,
       "servingSize": "1 loaf",
-      "size": "Small, Big"
+      "size": "Medium"
     },
     {
       "name": "Macarons Assortment",
@@ -153,10 +153,10 @@
       "description": "Colorful French macarons featuring flavors like pistachio, raspberry, vanilla, and chocolate.",
       "price": 25,
       "discountPrice": 22,
-      "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/W7LCF5cCHjCrKEwS_RHTZP3kD_xkQ_V-hwqonN1YxBY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAxLzcxLzAzLzkw/LzM2MF9GXzE3MTAz/OTA5M19Ia24wclBo/dHJHUnc0ckM5UDFR/WHRoMGdUalFEWk1S/aC5qcGc",
       "ingredients": "Almond Flour, Egg Whites, Sugar, Buttercream",
-      "size": "Big, Family",
-      "servingSize": "1 whole",
+      "size": "Medium, Large",
+      "servingSize": "6 pieces",
       "available": false,
       "id": "11"
     },
@@ -167,26 +167,26 @@
       "description": "Classic Italian dessert made of ladyfingers dipped in coffee, layered with a whipped mixture of eggs, sugar, and mascarpone cheese.",
       "price": 32,
       "discountPrice": 28,
-      "image": "https://images.unsplash.com/photo-1571115177098-24de2bc5b67b?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/L4AdxaSEnljFVO6JoQj-OxaWTpKdPekj5bgr_xiFkDs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y3VsaW5hcnloaWxs/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMC8wOS9UaXJh/bWlzdS1SZWNpcGUt/Q3VsaW5hcnktSGls/bC1MUi0wMy5qcGc",
       "ingredients": "Mascarpone, Ladyfingers, Espresso, Cocoa Powder",
-      "available": true,
+      "available": false,
       "rating": 5,
-      "servingSize": "5 pieces",
-      "size": "Small, Big, Family"
+      "servingSize": "1 slice",
+      "size": "Small, Medium, Large"
     },
     {
       "id": "13",
-      "name": "Pain au Chocolat",
+      "name": "Pain au Chocolate",
       "category": "Pastries",
       "description": "A sweet roll of flaky, buttery dough with two pieces of dark chocolate in the center.",
       "price": 6,
       "discountPrice": 5,
-      "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/NmDetn1nRr8mAkzDm5vG7VZ3yNsLLyi8XuyiN4dJi6s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTc5/Mjg3Mzc3L3Bob3Rv/L2Nob2NvbGF0ZS1i/cmVhZC5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9ZmhzSFo0/bFN1NkFSVDlrbHd1/ai1SelJBOG14ZUZr/QjhLSGpMaWRmdEli/WT0",
       "ingredients": "Flour, Butter, Dark Chocolate, Sugar, Yeast",
       "available": true,
       "rating": 4.8,
       "servingSize": "1 loaf",
-      "size": "Small, Big"
+      "size": "Small, Medium"
     },
     {
       "id": "14",
@@ -195,12 +195,12 @@
       "description": "A crisp buttery shell filled with rich pastry cream and topped with glazed fresh seasonal fruits.",
       "price": 8,
       "discountPrice": 7,
-      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20eb4?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/E4IzTFhsnh5F8Fdd4fyHD8PYLm6RnnWyrE-KQI0MMog/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy9mcnVp/dC10YXJ0LXNlY29u/ZGFyeS02NWVmNTRk/N2U4ZWZkLmpwZz9j/cm9wPTF4dzoxeGg7/Y2VudGVyLHRvcCZy/ZXNpemU9OTgwOio",
       "ingredients": "Flour, Butter, Pastry Cream, Mixed Fruits",
       "available": true,
       "rating": 4.7,
-      "servingSize": "2 pieces",
-      "size": "Big, Family"
+      "servingSize": "1 slice",
+      "size": "Medium"
     },
     {
       "name": "Oatmeal Raisin Cookies",
@@ -208,9 +208,9 @@
       "description": "Chewy, comforting cookies full of rolled oats, plump raisins, and a hint of cinnamon.",
       "price": 10,
       "discountPrice": 8,
-      "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/6b1kWOtjBrSMIK2tGER-kpplqVf99vdIXuZeq0S_O04/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9qb3lm/b29kc3Vuc2hpbmUu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI0LzAyL29hdG1l/YWwtcmFpc2luLWNv/b2tpZXMtcmVjaXBl/LTF4MS0xLmpwZw",
       "ingredients": "Oats, Flour, Raisins, Brown Sugar, Cinnamon",
-      "size": "Small, Big, Family",
+      "size": "Small, Medium, Large",
       "servingSize": "3 cookies",
       "available": false,
       "id": "15"
@@ -222,12 +222,12 @@
       "description": "Classic peanut butter cookies with the iconic criss-cross pattern. Sweet, salty, and crumbly.",
       "price": 11,
       "discountPrice": 9,
-      "image": "https://images.unsplash.com/photo-1618685161048-c1fa9048a609?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/cfrufd33kUJA2Eq9pE98MExjU926FNQWDOhErBSWM9Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTI2/MzYxMTMzOC9waG90/by9wZWFudXQtYnV0/dGVyLWNvb2tpZXMt/b24tYS10YWJsZS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/QkF6Tjd4SE5yUGpk/Qk0tVElfa1pqNDlV/SjNiR2tfTlJnX1d1/M3RXUEFaVT0",
       "ingredients": "Peanut Butter, Flour, Sugar, Butter, Egg",
       "available": true,
       "rating": 4.6,
       "servingSize": "1 cookie",
-      "size": "Small, Big"
+      "size": "Medium, Large"
     },
     {
       "id": "17",
@@ -236,12 +236,12 @@
       "description": "Italian white bread with a porous, chewy texture and a crisp crust. Perfect for paninis.",
       "price": 6,
       "discountPrice": 5,
-      "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bfcbc?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/wydJD_Aaa_GKattEFiyq3_rvz6baS14ajMKIvFY3wKQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGhlcGVyZmVjdGxv/YWYuY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDE4LzA4L3Ro/ZXBlcmZlY3Rsb2Fm/LWNpYWJhdHRhLWJy/ZWFkLXJlY2lwZS12/ZXJ0LTIuanBn",
       "ingredients": "Flour, Water, Olive Oil, Salt, Yeast",
       "available": true,
       "rating": 4.6,
       "servingSize": "1 whole",
-      "size": "Big, Family"
+      "size": "Medium, Large"
     },
     {
       "name": "Whole Wheat Bread",
@@ -249,9 +249,9 @@
       "description": "Nutritious whole wheat loaf baked with a touch of honey for natural sweetness.",
       "price": 5,
       "discountPrice": 4,
-      "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/sQPWYzu0OeneF8Zl6E20FTjIkJjZq0T-eQl6pKifnlg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzAyLzkzLzE5LzM1/LzM2MF9GXzI5MzE5/MzUyNF9PNXlwZTdu/Q0d3eml0dFBUUWQy/NEhRQmJxWUVnaHhR/di5qcGc",
       "ingredients": "Whole Wheat Flour, Honey, Yeast, Water",
-      "size": "Small, Big, Family",
+      "size": "Small, Medium, Large",
       "servingSize": "5 slices",
       "available": false,
       "id": "18"
@@ -263,12 +263,12 @@
       "description": "Zesty and sweet lemon curd set in a buttery shortbread crust, topped with fresh berries.",
       "price": 18,
       "discountPrice": 15,
-      "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20eb4?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/UpJwNwvkIdTVcR7GYP16DFREEWi1ZvVyksrObgwOKZY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yYXlt/b25kYmxhbmMuY29t/L19uZXh0L2ltYWdl/Lz91cmw9L2ltYWdl/cy9yZWNpcGVzL1Jh/eW1vbmRfQmxhbmNf/MDAxLTE0ODcuanBn/Jnc9Mzg0MCZxPTc1",
       "ingredients": "Lemons, Eggs, Sugar, Butter, Flour",
       "available": true,
       "rating": 4.8,
-      "servingSize": "1 whole",
-      "size": "Small, Big"
+      "servingSize": "2 slices",
+      "size": "Small, Medium"
     },
     {
       "id": "20",
@@ -277,12 +277,12 @@
       "description": "Rich red velvet layers frosted with our signature cream cheese icing.",
       "price": 45,
       "discountPrice": 40,
-      "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/XPzbluPsncbS312BcWQp-WMPl07yCpoqSrw46Nqwqws/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aGVz/Y3JhbmxpbmUuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIz/LzA2L1JFRC1WRUxW/RVQtQ0FLRS0yMy1X/RUItMDIuanBn",
       "ingredients": "Flour, Cocoa Powder, Buttermilk, Cream Cheese",
-      "available": true,
+      "available": false,
       "rating": 4.9,
-      "servingSize": "2 slices",
-      "size": "Big, Family"
+      "servingSize": "1 slice",
+      "size": "Medium, Large"
     },
     {
       "id": "21",
@@ -291,12 +291,12 @@
       "description": "Flaky puff pastry filled with spiced apple compote and glazed with icing.",
       "price": 4,
       "discountPrice": 3,
-      "image": "https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/ypFe9kje0n1akj--1oKDXo1TdhkSHAhJA7fGAp6XdR8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmVw/cHlraXRjaGVuLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/MC8wOC9BcHBsZS10/dXJub3ZlcnMtYmxv/Zy0xLmpwZw",
       "ingredients": "Apples, Cinnamon, Puff Pastry, Sugar",
       "available": true,
       "rating": 4.5,
-      "servingSize": "3 pieces",
-      "size": "Small, Big, Family"
+      "servingSize": "1 piece",
+      "size": "Small, Medium, Large"
     },
     {
       "id": "22",
@@ -305,12 +305,12 @@
       "description": "Classic fruit Danish topped with sweet cream cheese and mixed berries.",
       "price": 5,
       "discountPrice": 4,
-      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/KwfnkVw3gngZtaZy17KGACjFxeoLc-T2YhWmbzU7b1w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vdXJi/ZXN0Yml0ZXMuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIy/LzA1L1VCNUEyMzYy/LmpwZw",
       "ingredients": "Danish Dough, Cream Cheese, Berries",
       "available": true,
       "rating": 4.6,
-      "servingSize": "1 slice",
-      "size": "Small, Big"
+      "servingSize": "2 slices",
+      "size": "Small, Medium"
     },
     {
       "id": "23",
@@ -319,12 +319,12 @@
       "description": "Soft and chewy cookies rolled in a generous coat of cinnamon sugar.",
       "price": 9,
       "discountPrice": 8,
-      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/BGDS9FROWL7KASBAlM0tyAYAsAmnwIQPJ11xG2ZQ1hk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy9zbmlj/a2VyZG9vZGxlcy1p/bmRleC02NGVmYmY2/MGUxYzJlLmpwZz9j/cm9wPTAuODkxeHc6/MS4wMHhoOzAuMDU1/NHh3LDAmcmVzaXpl/PTk4MDoq",
       "ingredients": "Flour, Butter, Cinnamon, Sugar, Cream of Tartar",
       "available": true,
       "rating": 4.7,
-      "servingSize": "1 cookie",
-      "size": "Big, Family"
+      "servingSize": "3 cookies",
+      "size": "Medium, Large"
     },
     {
       "name": "Macadamia Nut Cookies",
@@ -332,9 +332,9 @@
       "description": "Rich cookies loaded with white chocolate chips and toasted macadamia nuts.",
       "price": 14,
       "discountPrice": 12,
-      "image": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?w=400&h=300&fit=crop",
+      "image": "https://imgs.search.brave.com/eUku5FckN2dTzD7OU1xJv9tQzIbGfQMiTxfbVjOq1Gk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y2FpdGxpbnN0YWJs/ZS5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMTIvQTU4/M0M4N0UtRTkzNy00/M0M0LUJCQjctQzUy/ODE2NkVBQTIzLTY4/M3gxMDI0LmpwZw",
       "ingredients": "Macadamia Nuts, White Chocolate, Flour, Butter",
-      "size": "Small, Big, Family",
+      "size": "Small, Medium, Large",
       "servingSize": "2 cookies",
       "available": false,
       "id": "24"

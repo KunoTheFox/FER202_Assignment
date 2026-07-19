@@ -19,6 +19,7 @@ function ManagerDashboard() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [selectedAvailability, setSelectedAvailability] = useState('All');
+  const [selectedSize, setSelectedSize] = useState('All');
   const [sortOrder, setSortOrder] = useState(''); // 'asc' or 'desc'
 
   useEffect(() => {
@@ -65,7 +66,12 @@ function ManagerDashboard() {
     displayedProducts = displayedProducts.filter(p => p.available === isAvail);
   }
 
-  // 4. Sort by price
+  // 4. Filter by size
+  if (selectedSize !== 'All') {
+    displayedProducts = displayedProducts.filter(p => p.size && p.size.includes(selectedSize));
+  }
+
+  // 5. Sort by price
   if (sortOrder === 'asc') {
     displayedProducts.sort((a, b) => a.discountPrice - b.discountPrice);
   } else if (sortOrder === 'desc') {
@@ -85,7 +91,7 @@ function ManagerDashboard() {
             </h3>
             <span
               style={{ fontSize: '0.8rem', color: '#64748b', textDecoration: 'underline', cursor: 'pointer' }}
-              onClick={() => { setSearchTerm(''); setSelectedCategory('All'); setSelectedAvailability('All'); }}
+              onClick={() => { setSearchTerm(''); setSelectedCategory('All'); setSelectedAvailability('All'); setSelectedSize('All'); }}
             >
               Clear all
             </span>
@@ -148,6 +154,27 @@ function ManagerDashboard() {
                       style={{ cursor: 'pointer' }}
                     />
                     {status}
+                  </label>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div style={{ marginBottom: '25px' }}>
+            <label style={{ display: 'block', fontWeight: 'bold', marginBottom: '10px', color: '#334155' }}>SIZE</label>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+              {['All', 'Small', 'Medium', 'Large'].map((size) => (
+                <li key={size} style={{ marginBottom: '12px' }}>
+                  <label style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '10px', color: '#475569', fontSize: '0.95rem' }}>
+                    <input
+                      type="radio"
+                      name="size"
+                      value={size}
+                      checked={selectedSize === size}
+                      onChange={(e) => setSelectedSize(e.target.value)}
+                      style={{ cursor: 'pointer' }}
+                    />
+                    {size}
                   </label>
                 </li>
               ))}

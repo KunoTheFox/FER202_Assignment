@@ -12,40 +12,57 @@ export function CartProvider({ children }) {
   const [cartItems, setCartItems] = useState([]);
 
   // Add product to cart
-  const addToCart = (product) => {
+  const addToCart = (product, quantity = 1) => {
     setCartItems((prevItems) => {
-      // Check if product is already in the cart
-      const existingItem = prevItems.find((item) => item.product.id === product.id);
+      // Use a composite key (id + size) if size exists
+      const cartItemId = product.selectedSize 
+        ? `${product.id}-${product.selectedSize}` 
+        : product.id;
+
+      // Check if product is already in the cart with the same size
+      const existingItemIndex = prevItems.findIndex((item) => {
+        const itemId = item.product.selectedSize 
+          ? `${item.product.id}-${item.product.selectedSize}` 
+          : item.product.id;
+        return itemId === cartItemId;
+      });
       
-      if (existingItem) {
-        // If it exists, just increase the quantity by 1
-        return prevItems.map((item) =>
-          item.product.id === product.id
-            ? { ...item, quantity: item.quantity + 1 }
-            : item
-        );
+      if (existingItemIndex >= 0) {
+        // If it exists, increase the quantity
+        const updatedItems = [...prevItems];
+        updatedItems[existingItemIndex].quantity += quantity;
+        return updatedItems;
       } else {
-        // If it doesn't exist, add it with quantity 1
-        return [...prevItems, { product, quantity: 1 }];
+        // If it doesn't exist, add it
+        return [...prevItems, { product, quantity }];
       }
     });
   };
 
   // Remove product from cart entirely
-  const removeFromCart = (productId) => {
-    setCartItems((prevItems) => prevItems.filter((item) => item.product.id !== productId));
+  const removeFromCart = (cartItemId) => {
+    setCartItems((prevItems) => prevItems.filter((item) => {
+      const itemId = item.product.selectedSize 
+          ? `${item.product.id}-${item.product.selectedSize}` 
+          : item.product.id;
+      return itemId !== cartItemId;
+    }));
   };
 
   // Update specific quantity of a product
-  const updateQuantity = (productId, newQuantity) => {
+  const updateQuantity = (cartItemId, newQuantity) => {
     if (newQuantity < 1) return; // Prevent negative or zero quantities
 
     setCartItems((prevItems) =>
-      prevItems.map((item) =>
-        item.product.id === productId
-          ? { ...item, quantity: newQuantity }
-          : item
-      )
+      prevItems.map((item) => {
+        const itemId = item.product.selectedSize 
+          ? `${item.product.id}-${item.product.selectedSize}` 
+          : item.product.id;
+        if (itemId === cartItemId) {
+          return { ...item, quantity: newQuantity };
+        }
+        return item;
+      })
     );
   };
 

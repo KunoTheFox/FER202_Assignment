@@ -14,6 +14,8 @@ function Products() {
   // Filtering & Sorting State
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('');
+  const [selectedAvailability, setSelectedAvailability] = useState('All');
+  const [selectedSize, setSelectedSize] = useState('All');
   const [sortOrder, setSortOrder] = useState('');
 
   // Fetch all products on mount
@@ -36,7 +38,18 @@ function Products() {
   const filteredProducts = products.filter(product => {
     const matchesSearch = product.name.toLowerCase().includes(searchTerm.toLowerCase());
     const matchesCategory = selectedCategory ? product.category === selectedCategory : true;
-    return matchesSearch && matchesCategory;
+    
+    let matchesAvailability = true;
+    if (selectedAvailability !== 'All') {
+      matchesAvailability = selectedAvailability === 'In Stock' ? product.available : !product.available;
+    }
+
+    let matchesSize = true;
+    if (selectedSize !== 'All') {
+      matchesSize = product.size && product.size.includes(selectedSize);
+    }
+
+    return matchesSearch && matchesCategory && matchesAvailability && matchesSize;
   });
 
   const sortedProducts = [...filteredProducts].sort((a, b) => {
@@ -97,7 +110,7 @@ function Products() {
               </h3>
               <span
                 style={{ fontSize: '0.8rem', color: '#64748b', textDecoration: 'underline', cursor: 'pointer' }}
-                onClick={() => { setSearchTerm(''); setSelectedCategory(''); }}
+                onClick={() => { setSearchTerm(''); setSelectedCategory(''); setSelectedAvailability('All'); setSelectedSize('All'); }}
               >
                 Clear all
               </span>
@@ -142,6 +155,48 @@ function Products() {
                     </li>
                   );
                 })}
+              </ul>
+            </div>
+
+            <div style={{ marginBottom: '25px' }}>
+              <label style={{ display: 'block', fontWeight: 'bold', marginBottom: '10px', color: '#334155' }}>AVAILABILITY</label>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+                {['All', 'In Stock', 'Out of Stock'].map((status) => (
+                  <li key={status} style={{ marginBottom: '12px' }}>
+                    <label style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '10px', color: '#475569', fontSize: '0.95rem' }}>
+                      <input
+                        type="radio"
+                        name="availability"
+                        value={status}
+                        checked={selectedAvailability === status}
+                        onChange={(e) => setSelectedAvailability(e.target.value)}
+                        style={{ cursor: 'pointer' }}
+                      />
+                      {status}
+                    </label>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div style={{ marginBottom: '25px' }}>
+              <label style={{ display: 'block', fontWeight: 'bold', marginBottom: '10px', color: '#334155' }}>SIZE</label>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+                {['All', 'Small', 'Medium', 'Large'].map((size) => (
+                  <li key={size} style={{ marginBottom: '12px' }}>
+                    <label style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '10px', color: '#475569', fontSize: '0.95rem' }}>
+                      <input
+                        type="radio"
+                        name="size"
+                        value={size}
+                        checked={selectedSize === size}
+                        onChange={(e) => setSelectedSize(e.target.value)}
+                        style={{ cursor: 'pointer' }}
+                      />
+                      {size}
+                    </label>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>

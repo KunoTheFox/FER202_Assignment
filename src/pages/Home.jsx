@@ -61,7 +61,7 @@ function Home() {
         {!loading && !error && (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '25px' }}>
             {products.slice(0, 8).map(product => (
-              <ProductCard key={product.id} product={product} />
+              <ProductCard key={product.id} product={product} showViewProduct={true} />
             ))}
           </div>
         )}
