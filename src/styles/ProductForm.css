@@ -1,0 +1,121 @@
+/* ============================================
+   ProductForm.css - Shared styles for Add & Edit forms
+   ============================================ */
+
+/* ---- Page title ---- */
+.form-page-title {
+  font-family: 'Georgia', serif;
+  font-size: 2.5rem;
+  color: var(--color-secondary);
+  margin-bottom: 30px;
+  border-bottom: 2px solid var(--color-border);
+  padding-bottom: 10px;
+}
+
+/* ---- Form card wrapper ---- */
+.form-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 36px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---- Individual form group (label + input) ---- */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Label */
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* Required field marker */
+.form-label-required {
+  color: var(--color-danger);
+  margin-left: 3px;
+}
+
+/* Input, select, textarea */
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-family: var(--font-family);
+  color: var(--color-text);
+  background-color: #fdf9f5;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(200, 131, 42, 0.15);
+}
+
+/* Input with validation error */
+.form-input-error {
+  border-color: var(--color-danger);
+}
+
+.form-input-error:focus {
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.15);
+}
+
+/* Textarea specific */
+.form-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Validation error message */
+.form-error-message {
+  font-size: 0.82rem;
+  color: var(--color-danger);
+  margin-top: 2px;
+}
+
+/* ---- Two-column row for price fields ---- */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ---- Image preview ---- */
+.form-image-preview {
+  margin-top: 10px;
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--color-border);
+}
+
+/* ---- Form action buttons ---- */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* ---- Submit feedback ---- */
+.form-submit-error {
+  color: var(--color-danger);
+  font-size: 0.9rem;
+  margin-top: 12px;
+}

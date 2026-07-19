@@ -1,0 +1,16 @@
+/* ============================================
+   Footer.css - Styles for the Footer component
+   ============================================ */
+
+.footer {
+  background-color: var(--color-secondary);
+  color: #b0a090;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  margin-top: 60px;
+}
+
+.footer strong {
+  color: var(--color-primary);
+}

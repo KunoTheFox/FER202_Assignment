@@ -1,0 +1,138 @@
+/* ============================================
+   global.css - Global Styles
+   - Base styles applied to the entire application
+   - Simple, clean, and readable design
+   ============================================ */
+
+/* Import Google Fonts for a clean, modern look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ---- CSS Reset & Box Model ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Make everything a bit smaller for 100% zoom */
+html {
+  font-size: 90%;
+}
+
+/* ---- Root Variables ---- */
+:root {
+  --color-primary: #c8832a;
+  /* warm amber - bread/bakery feel */
+  --color-primary-dark: #a66b1e;
+  --color-secondary: #4a3728;
+  /* dark brown */
+  --color-bg: #faf7f2;
+  /* warm off-white */
+  --color-surface: #ffffff;
+  --color-border: #e8ddd0;
+  --color-text: #3a2e24;
+  --color-text-light: #7a6a5a;
+  --color-danger: #dc3545;
+  --color-success: #28a745;
+
+  --font-family: 'Poppins', sans-serif;
+  --border-radius: 8px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ---- Base Styles ---- */
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ---- Main Content Area ---- */
+/* Adds padding below the fixed header so content is not hidden */
+.main-content {
+  padding-top: 80px;
+  /* height of the header */
+  min-height: calc(100vh - 80px);
+}
+
+/* ---- Generic Page Container ---- */
+.page-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* ---- Utility: Button Styles ---- */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 0.9rem;
+  font-family: var(--font-family);
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  opacity: 0.85;
+}
+
+.btn-secondary {
+  background-color: var(--color-border);
+  color: var(--color-text);
+}
+
+.btn-secondary:hover {
+  background-color: #d5c8b8;
+}
+
+/* ---- Utility: Status Messages ---- */
+.status-loading,
+.status-error,
+.status-empty {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 1.1rem;
+}
+
+.status-error {
+  color: var(--color-danger);
+}
+
+/* ---- Utility: Disabled button state ---- */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---- Responsive: shrink padding on small screens ---- */
+@media (max-width: 600px) {
+  .page-container {
+    padding: 20px 14px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
